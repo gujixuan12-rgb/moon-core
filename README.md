@@ -26,7 +26,7 @@
 
 整部片是一个网页：[three.js](https://threejs.org) 搭场景、GLSL 写材质，约 1,850 行 JavaScript。一个无头 Chromium 逐帧打开这个页面，把时间拨到第 *t* 秒、截图、送进 ffmpeg 编码；配乐另用 Python 混音，最后合成 mp4。
 
-The whole film is a web page: three.js for the scene, hand-written GLSL for every material, ~1,850 lines of JavaScript. A headless Chromium seeks the page to time *t*, screenshots it, and pipes each frame into ffmpeg. The soundtrack is mixed in Python and muxed at the end.
+The whole film is a web page: three.js for the scene, hand-written GLSL for the moon, Earth, sky, beams and post-processing, ~1,850 lines of JavaScript. A headless Chromium seeks the page to time *t*, screenshots it, and pipes each frame into ffmpeg. The soundtrack is mixed in Python and muxed at the end.
 
 ```
 src/film.js      时间线：灯光、物件、镜头、特效，全由 t 决定        timeline — everything is a function of t
@@ -144,9 +144,9 @@ npm run build:lo   # 快速预览 960×540 30fps → out/prev.mp4
 npm run build      # 正式版 1920×1080 60fps → out/moon_core.mp4
 ```
 
-参考耗时（Apple 虚拟机 GPU）：正式版 2832 帧约 23 分钟（每帧约 0.49 秒）；预览版约 LO_TIME。
+参考耗时（Apple 虚拟机 GPU）：正式版 2832 帧约 23 分钟（每帧约 0.49 秒）；预览版 1416 帧约 3.5 分钟（每帧约 0.15 秒）。
 
-Reference timings on an Apple virtualized GPU: full 1080p60 (2,832 frames) ≈ 23 min; preview ≈ LO_TIME_EN.
+Reference timings on an Apple virtualized GPU: full 1080p60 (2,832 frames) ≈ 23 min; 960×540 30fps preview ≈ 3.5 min.
 
 ### 只看某几帧 / Render single frames
 
