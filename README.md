@@ -24,7 +24,7 @@
 
 ## 它是怎么做出来的 / How it's made
 
-整部片是一个网页：[three.js](https://threejs.org) 搭场景、GLSL 写材质，约 1,850 行 JavaScript。一个无头 Chromium 逐帧打开这个页面，把时间拨到第 *t* 秒、截图、送进 ffmpeg 编码；配乐另用 Python 混音，最后合成 mp4。
+整部片是一个网页：[three.js](https://threejs.org) 搭场景，月面、地球、天空、光束和后期全是手写 GLSL 着色器，约 1,850 行 JavaScript。一个无头 Chromium 逐帧打开这个页面，把时间拨到第 *t* 秒、截图、送进 ffmpeg 编码；配乐另用 Python 混音，最后合成 mp4。
 
 The whole film is a web page: three.js for the scene, hand-written GLSL for the moon, Earth, sky, beams and post-processing, ~1,850 lines of JavaScript. A headless Chromium seeks the page to time *t*, screenshots it, and pipes each frame into ffmpeg. The soundtrack is mixed in Python and muxed at the end.
 
