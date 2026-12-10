@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>月核</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{ "imports": { "three": "../node_modules/three/build/three.module.js" } }</script>
+</head><body>
+<script type="module">
+window.onerror = (m, s, l, c, e) => console.error('[log] ERR ' + m + ' @' + l + ':' + c);
+import('./film.js').catch(e => console.error('[log] import ' + e.message + '\n' + e.stack));
+</script>
+</body></html>

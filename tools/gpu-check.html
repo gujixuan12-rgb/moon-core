@@ -1,0 +1,6 @@
+<!doctype html><html><body><script>
+const c=document.createElement('canvas').getContext('webgl2');
+const e=c.getExtension('WEBGL_debug_renderer_info');
+window.INFO={gpu:c.getParameter(e.UNMASKED_RENDERER_WEBGL), cbf:!!c.getExtension('EXT_color_buffer_float'), clip:!!c.getExtension('EXT_clip_control'), maxSamples:c.getParameter(c.MAX_SAMPLES), maxTex:c.getParameter(c.MAX_TEXTURE_SIZE), aniso:!!c.getExtension('EXT_texture_filter_anisotropic'), flin:!!c.getExtension('OES_texture_float_linear')};
+window.READY=true; window.FILM={fps:1,duration:1,seek(){}};
+</script></body></html>

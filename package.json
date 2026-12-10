@@ -1,0 +1,22 @@
+{
+  "name": "moon-core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moon Core 月核 — a 47-second sci-fi short film computed entirely in code (three.js + headless Chromium).",
+  "license": "MIT",
+  "author": "gujixuan12-rgb",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "setup": "playwright install chromium",
+    "build": "bash tools/build.sh",
+    "build:lo": "bash tools/build.sh lo",
+    "frames": "node tools/render.js src/moon.html out/frames --frames 2.5,9,13,20,26,31,44 --size 1920x1080",
+    "gpu-check": "node tools/gpu-check.js"
+  },
+  "dependencies": {
+    "playwright": "1.65.2",
+    "three": "0.187.0"
+  }
+}
