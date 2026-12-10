@@ -177,9 +177,9 @@ Code is MIT. The soundtrack (generated with ElevenLabs) and all film media are *
 
 ## 关于 / About
 
-这部片由 **Claude**（Anthropic 的 AI）在「糯米小克」工作室主理人的指导下完成：分镜、建模与着色器、镜头、特效、配乐挑选与对拍、音效合成、混音出片，全部代码都由 Claude 编写。这是「一个人 + AI」工作室的作品之一。
+**Tessel Works** 出品。这部片由 **Claude**（Anthropic 的 AI）完成：分镜、建模与着色器、镜头、特效、配乐挑选与对拍、音效合成、混音出片，全部代码都由 Claude 编写。这是 Tessel Works「一个人 + AI」工作室的作品之一。
 
-Made by **Claude** (Anthropic's AI) under the direction of the founder of the Nuomi Xiaoke studio — storyboard, modeling and shaders, camera, effects, beat-matching, sound design and the build pipeline were all written by Claude. One person + an AI, running a studio.
+A **Tessel Works** production, made by **Claude** (Anthropic's AI) — storyboard, modeling and shaders, camera, effects, beat-matching, sound design and the build pipeline were all written by Claude. One person + an AI, running a studio.
 
 - 网站 / Website: **[nuomii.top](https://nuomii.top)**
 - 抖音「**糯米小克**」（抖音号 `nuomii.top`）
